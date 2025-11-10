@@ -1,0 +1,288 @@
+美国T-mobile US21928移动网
+美国Verizon6167移动网
+美国AT&T7018移动网
+美国Comcast7922固网
+美国Charter10796固网
+美国AT&T7018固网
+美国Verizon701固网
+加拿大Rogers812移动网
+加拿大Bell855移动网
+加拿大Telus852移动网
+加拿大Bell577固网
+加拿大Rogers812固网
+加拿大Telus852固网
+加拿大Videotron5769固网
+新加坡Singtel45143移动网
+新加坡M14773移动网
+新加坡M117547移动网
+新加坡Starhub55430移动网
+新加坡Singtel9506固网
+新加坡Starhub4657固网
+新加坡M14773固网
+新加坡M117547固网
+香港HKT（PCCW）4515移动网
+香港CMHK9231移动网
+香港CMHK137872移动网
+香港Hutchison HGC10118移动网
+香港SmarTone17924移动网
+香港HKT（PCCW）4760固网
+香港HKBN9269固网
+香港HKBN9381固网
+香港HKBN10103固网
+香港HGC9304固网
+日本NTT Docomo9605移动网
+日本KDDI2516移动网
+日本Softbank17676移动网
+日本NTT4713固网
+日本Softbank17676固网
+日本KDDI2516固网
+日本JCOM9824固网
+日本Sony2527固网
+泰国TRUE17552移动网
+泰国AIS131445移动网
+泰国NT23969移动网
+泰国AIS133481固网
+泰国TRUE7470固网
+泰国NT23969固网
+菲律宾PLDT9299移动网
+菲律宾Globe132199移动网
+菲律宾DITO139831移动网
+菲律宾PLDT9299固网
+菲律宾Converge17639固网
+菲律宾Globe4775固网
+越南Viettel24086移动网
+越南VNPT135905移动网
+越南Mobifone131429移动网
+越南VNPT45899固网
+越南Viettel7552固网
+越南FPT18403固网
+马来西亚Celcom10030移动网
+马来西亚Digi4818移动网
+马来西亚Maxis9534移动网
+马来西亚U Mobile38466移动网
+马来西亚TM4788固网
+马来西亚Maxis9534固网
+马来西亚YTL45960固网
+印尼Telkomsel23693移动网
+印尼Indosat4761移动网
+印尼XL24203移动网
+印尼Smartfren18004移动网
+印尼Telkom7713固网
+印尼Indonesia Comnets Plus9341固网
+印尼Link Net(First Media）23700固网
+韩国SKT9644移动网
+韩国KT4766移动网
+韩国LG Uplus17858移动网
+韩国KT4766固网
+韩国SKB(SKT子公司）9318固网
+韩国LG Uplus3786固网
+中国台湾CHT17421移动网
+中国台湾Taiwan mobile24158移动网
+中国台湾fetnet(Far EasTone)9674移动网
+中国台湾CHT3462固网
+中国台湾zhongjia中嘉宽频9416固网
+中国台湾kbro38841固网
+中国台湾TBC台湾宽带通讯131596固网
+澳大利亚Telstra1221移动网
+澳大利亚Optus4804移动网
+澳大利亚TPG7545移动网
+澳大利亚Telstra1221固网
+澳大利亚TPG7545固网
+澳大利亚Optus4804固网
+澳大利亚Aussie4764固网
+印度Jio55836移动网
+印度Airtel45609移动网
+印度Vi（Vodafone）38266移动网
+印度Vi（Vodafone）45271移动网
+印度BSNL9829移动网
+印度Jio55836固网
+印度Airtel24560固网
+印度BSNL9829固网
+以色列Cellcom1680移动网
+以色列Partner（曾以Orange品牌）12400移动网
+以色列Pelephone16116移动网
+以色列Hot mobile21450移动网
+以色列Bezeq6810固网
+以色列Cellcom1680固网
+以色列Partner12400固网
+以色列Hot12849固网
+沙特STC39891移动网
+沙特Mobily35819移动网
+沙特Zain43766移动网
+沙特STC25019固网
+沙特Mobily35819固网
+沙特Salam35753固网
+阿联酋Etisalat5384移动网
+阿联酋DU15802移动网
+阿联酋Etisalat5384固网
+阿联酋DU15802固网
+巴林Batelco5416移动网
+巴林STC（viva)51375移动网
+巴林Zain31452移动网
+巴林Bahrain5416固网
+巴林Zain31452固网
+巴林STC（viva)51375固网
+科威特Ooredoo29357移动网
+科威特Zain42961移动网
+科威特STC47589移动网
+科威特FTC21050固网
+科威特STC47589固网
+科威特Bonline3225固网
+阿曼Omantel28885移动网
+阿曼Ooredoo50010移动网
+阿曼Vodafone Oman212661移动网
+阿曼Omantel28885固网
+阿曼Ooredoo50010固网
+阿曼Awasr204170固网
+卡塔尔Ooredoo Qatar42298移动网
+卡塔尔Vodafone Qatar211559移动网
+卡塔尔Ooredoo Qatar8781固网
+卡塔尔Vodafone Qatar48728固网
+土耳其Turkcell16135移动网
+土耳其Turk Telekom mobile（TT mobile）47331移动网
+土耳其Vodafone.tr8386移动网
+土耳其Turk Telekom9121固网
+土耳其Turkcell superonline34984固网
+土耳其Vodafone.tr15897固网
+土耳其Turksat47524固网
+土耳其TurkNet12735固网
+埃及Vodafone Egypt36935移动网
+埃及Orange Egypt37069移动网
+埃及e& Egypt36992移动网
+埃及Telecom Egypt8452移动网
+埃及Telecom Egypt8452固网
+埃及Vodafone Egypt24835固网
+埃及Orange Egypt24863固网
+尼日利亚MTN29465移动网
+尼日利亚Airtel36873移动网
+尼日利亚Globacom328309移动网
+尼日利亚Globacom37148移动网
+尼日利亚MTN29465固网
+尼日利亚Spectranet37340固网
+肯尼亚Safaricom37061移动网
+肯尼亚Airtel327708移动网
+肯尼亚Telkom12455移动网
+肯尼亚Safaricom33771固网
+肯尼亚"Jamii(JTFaiba)"36866
+肯尼亚Wananchi15399固网
+肯尼亚Poa328331固网
+南非Vodacom29975移动网
+南非Vodacom36994移动网
+南非MTN12091移动网
+南非Telkom37457移动网
+南非Cell C37168移动网
+南非Telkom5713固网
+南非MTN16637固网
+南非Cell C37168固网
+南非MWEB20011固网
+俄罗斯MTS25513移动网
+俄罗斯MegaFon31133移动网
+俄罗斯MegaFon25159移动网
+俄罗斯MegaFon31213移动网
+俄罗斯Tele212958移动网
+俄罗斯Tele241330移动网
+俄罗斯Beeline16345移动网
+俄罗斯Rostelecom12389固网
+俄罗斯MTS25513固网
+俄罗斯ER-Telecom9049固网
+俄罗斯Beeline8402固网
+英国O2 UK35228移动网
+英国EE12576移动网
+英国Vodafone UK25135移动网
+英国Vodafone UK25310移动网
+英国Hutchison UK206067移动网
+英国BT2856固网
+英国Sky5607固网
+英国Virgin Media5089固网
+英国TalkTalk13285固网
+英国Vodafone UK5378固网
+法国Orange3215移动网
+法国Bouygues5410移动网
+法国Altice49902移动网
+法国Free mobile51207移动网
+法国Orange3215固网
+法国Free12322固网
+法国Altice(SFR)15557固网
+法国Bouygues5410固网
+西班牙MasOrange12479移动网
+西班牙MasOrange15704移动网
+西班牙Telefonica3352移动网
+西班牙Vodafone6739移动网
+西班牙MasOrange12479固网
+西班牙Telefonica3352固网
+西班牙Vodafone12430固网
+西班牙DIGI57269固网
+意大利Vodafone30722移动网
+意大利Telecom Italia16232移动网
+意大利WindTre24608移动网
+意大利iliad29447移动网
+意大利Telecom Italia3269固网
+意大利Vodafone30722固网
+意大利WindTre1267固网
+意大利Fastweb12874固网
+荷兰KPN1136移动网
+荷兰Odido13127移动网
+荷兰VodafoneZiggo33915移动网
+荷兰KPN1136固网
+荷兰VodafoneZiggo33915固网
+荷兰Odido50266固网
+德国Telefonica6805移动网
+德国DT3320移动网
+德国Vodafone3209移动网
+德国DT3320固网
+德国Vodafone3209固网
+德国1&18881固网
+德国Telefonica6805固网
+波兰Orange5617移动网
+波兰Play201019移动网
+波兰T-mobile12912移动网
+波兰Plus8374移动网
+波兰Orange5617固网
+波兰Plus8374固网
+波兰Play39603固网
+波兰Vectra29314固网
+墨西哥Radiomovil28403移动网
+墨西哥AT&T28469移动网
+墨西哥Telefonica Movil7438移动网
+墨西哥ALTAN Redes265540移动网
+墨西哥Telmex8151固网
+墨西哥Televisa Cable28548固网
+墨西哥TotalPlay17072固网
+墨西哥MegaCable13999固网
+巴西Telefonica27699移动网
+巴西Telefonica26599移动网
+巴西Claro28573移动网
+巴西TIM26615移动网
+巴西Claro4230固网
+巴西Telefonica18881固网
+巴西Oi(Vtal)7738固网
+巴西Oi(Vtal)8167固网
+阿根廷Claro19037移动网
+阿根廷Telecom7303移动网
+阿根廷Telefonica22927移动网
+阿根廷Telecom7303固网
+阿根廷Telmex11664固网
+阿根廷Telefonica10834固网
+秘鲁Claro12252移动网
+秘鲁Telefonica6147移动网
+秘鲁Entel21575移动网
+秘鲁Bitel262210移动网
+秘鲁Telefonica6147固网
+秘鲁Claro12252固网
+秘鲁Wi-Net265691固网
+哥伦比亚Claro10620移动网
+哥伦比亚Telefonica3816移动网
+哥伦比亚Une EPM(tigo)27831移动网
+哥伦比亚Claro14080固网
+哥伦比亚Une EPM(tigo)13489固网
+哥伦比亚Telefonica3816固网
+哥伦比亚ETB19429固网
+智利Entel27651移动网
+智利Telefonica27680移动网
+智利WOM52341移动网
+智利Claro27995移动网
+智利Telefonica7418固网
+智利VTR22047固网
+智利Paciflco27901固网
+智利Entel27651固网
+智利Claro6535固网

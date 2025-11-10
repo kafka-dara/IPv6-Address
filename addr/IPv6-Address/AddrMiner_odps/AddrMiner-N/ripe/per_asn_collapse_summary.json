@@ -1,0 +1,1682 @@
+{
+  "AS21928": {
+    "v6": {
+      "original": 261,
+      "collapsed": 5,
+      "ratio": 0.019157
+    }
+  },
+  "AS6167": {
+    "v6": {
+      "original": 1479,
+      "collapsed": 820,
+      "ratio": 0.554429
+    }
+  },
+  "AS7018": {
+    "v6": {
+      "original": 46,
+      "collapsed": 31,
+      "ratio": 0.673913
+    }
+  },
+  "AS7922": {
+    "v6": {
+      "original": 5,
+      "collapsed": 5,
+      "ratio": 1.0
+    }
+  },
+  "AS10796": {
+    "v6": {
+      "original": 15,
+      "collapsed": 10,
+      "ratio": 0.666667
+    }
+  },
+  "AS701": {
+    "v6": {
+      "original": 38,
+      "collapsed": 13,
+      "ratio": 0.342105
+    }
+  },
+  "AS812": {
+    "v6": {
+      "original": 543,
+      "collapsed": 7,
+      "ratio": 0.012891
+    }
+  },
+  "AS855": {
+    "v6": {
+      "original": 6,
+      "collapsed": 1,
+      "ratio": 0.166667
+    }
+  },
+  "AS852": {
+    "v6": {
+      "original": 30,
+      "collapsed": 9,
+      "ratio": 0.3
+    }
+  },
+  "AS577": {
+    "v6": {
+      "original": 55,
+      "collapsed": 36,
+      "ratio": 0.654545
+    }
+  },
+  "AS5769": {
+    "v6": {
+      "original": 11,
+      "collapsed": 1,
+      "ratio": 0.090909
+    }
+  },
+  "AS45143": {
+    "v6": {
+      "original": 61,
+      "collapsed": 1,
+      "ratio": 0.016393
+    }
+  },
+  "AS4773": {
+    "v6": {
+      "original": 23,
+      "collapsed": 1,
+      "ratio": 0.043478
+    }
+  },
+  "AS17547": {
+    "v6": {
+      "original": 3,
+      "collapsed": 3,
+      "ratio": 1.0
+    }
+  },
+  "AS55430": {
+    "v6": {
+      "original": 150,
+      "collapsed": 17,
+      "ratio": 0.113333
+    }
+  },
+  "AS9506": {
+    "v6": {
+      "original": 235,
+      "collapsed": 1,
+      "ratio": 0.004255
+    }
+  },
+  "AS4657": {
+    "v6": {
+      "original": 86,
+      "collapsed": 2,
+      "ratio": 0.023256
+    }
+  },
+  "AS4515": {
+    "v6": {
+      "original": 12,
+      "collapsed": 4,
+      "ratio": 0.333333
+    }
+  },
+  "AS9231": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS137872": {
+    "v6": {
+      "original": 3,
+      "collapsed": 1,
+      "ratio": 0.333333
+    }
+  },
+  "AS10118": {
+    "v6": {
+      "original": 18,
+      "collapsed": 1,
+      "ratio": 0.055556
+    }
+  },
+  "AS17924": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS4760": {
+    "v6": {
+      "original": 8,
+      "collapsed": 1,
+      "ratio": 0.125
+    }
+  },
+  "AS9269": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS9381": {
+    "v6": {
+      "original": 4,
+      "collapsed": 1,
+      "ratio": 0.25
+    }
+  },
+  "AS10103": {
+    "v6": {
+      "original": 12,
+      "collapsed": 4,
+      "ratio": 0.333333
+    }
+  },
+  "AS9304": {
+    "v6": {
+      "original": 14,
+      "collapsed": 4,
+      "ratio": 0.285714
+    }
+  },
+  "AS9605": {
+    "v6": {
+      "original": 325,
+      "collapsed": 65,
+      "ratio": 0.2
+    }
+  },
+  "AS2516": {
+    "v6": {
+      "original": 9,
+      "collapsed": 7,
+      "ratio": 0.777778
+    }
+  },
+  "AS17676": {
+    "v6": {
+      "original": 3,
+      "collapsed": 3,
+      "ratio": 1.0
+    }
+  },
+  "AS4713": {
+    "v6": {
+      "original": 6,
+      "collapsed": 5,
+      "ratio": 0.833333
+    }
+  },
+  "AS9824": {
+    "v6": {
+      "original": 62,
+      "collapsed": 2,
+      "ratio": 0.032258
+    }
+  },
+  "AS2527": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS17552": {
+    "v6": {
+      "original": 419,
+      "collapsed": 1,
+      "ratio": 0.002387
+    }
+  },
+  "AS131445": {
+    "v6": {
+      "original": 157,
+      "collapsed": 77,
+      "ratio": 0.490446
+    }
+  },
+  "AS23969": {
+    "v6": {
+      "original": 7,
+      "collapsed": 1,
+      "ratio": 0.142857
+    }
+  },
+  "AS133481": {
+    "v6": {
+      "original": 105,
+      "collapsed": 31,
+      "ratio": 0.295238
+    }
+  },
+  "AS7470": {
+    "v6": {
+      "original": 24,
+      "collapsed": 6,
+      "ratio": 0.25
+    }
+  },
+  "AS9299": {
+    "v6": {
+      "original": 10,
+      "collapsed": 1,
+      "ratio": 0.1
+    }
+  },
+  "AS132199": {
+    "v6": {
+      "original": 220,
+      "collapsed": 146,
+      "ratio": 0.663636
+    }
+  },
+  "AS139831": {
+    "v6": {
+      "original": 22,
+      "collapsed": 1,
+      "ratio": 0.045455
+    }
+  },
+  "AS17639": {
+    "v6": {
+      "original": 32,
+      "collapsed": 2,
+      "ratio": 0.0625
+    }
+  },
+  "AS4775": {
+    "v6": {
+      "original": 332,
+      "collapsed": 2,
+      "ratio": 0.006024
+    }
+  },
+  "AS24086": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS135905": {
+    "v6": {
+      "original": 47,
+      "collapsed": 34,
+      "ratio": 0.723404
+    }
+  },
+  "AS131429": {
+    "v6": {
+      "original": 671,
+      "collapsed": 19,
+      "ratio": 0.028316
+    }
+  },
+  "AS45899": {
+    "v6": {
+      "original": 332,
+      "collapsed": 3,
+      "ratio": 0.009036
+    }
+  },
+  "AS7552": {
+    "v6": {
+      "original": 3958,
+      "collapsed": 4,
+      "ratio": 0.001011
+    }
+  },
+  "AS18403": {
+    "v6": {
+      "original": 3581,
+      "collapsed": 1,
+      "ratio": 0.000279
+    }
+  },
+  "AS10030": {
+    "v6": {
+      "original": 2,
+      "collapsed": 1,
+      "ratio": 0.5
+    }
+  },
+  "AS4818": {
+    "v6": {
+      "original": 6,
+      "collapsed": 2,
+      "ratio": 0.333333
+    }
+  },
+  "AS9534": {
+    "v6": {
+      "original": 13,
+      "collapsed": 2,
+      "ratio": 0.153846
+    }
+  },
+  "AS38466": {
+    "v6": {
+      "original": 2,
+      "collapsed": 1,
+      "ratio": 0.5
+    }
+  },
+  "AS4788": {
+    "v6": {
+      "original": 48,
+      "collapsed": 19,
+      "ratio": 0.395833
+    }
+  },
+  "AS45960": {
+    "v6": {
+      "original": 29,
+      "collapsed": 1,
+      "ratio": 0.034483
+    }
+  },
+  "AS23693": {
+    "v6": {
+      "original": 150,
+      "collapsed": 3,
+      "ratio": 0.02
+    }
+  },
+  "AS4761": {
+    "v6": {
+      "original": 92,
+      "collapsed": 23,
+      "ratio": 0.25
+    }
+  },
+  "AS24203": {
+    "v6": {
+      "original": 244,
+      "collapsed": 2,
+      "ratio": 0.008197
+    }
+  },
+  "AS18004": {
+    "v6": {
+      "original": 33,
+      "collapsed": 13,
+      "ratio": 0.393939
+    }
+  },
+  "AS7713": {
+    "v6": {
+      "original": 581,
+      "collapsed": 4,
+      "ratio": 0.006885
+    }
+  },
+  "AS9341": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS23700": {
+    "v6": {
+      "original": 18,
+      "collapsed": 1,
+      "ratio": 0.055556
+    }
+  },
+  "AS9644": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS4766": {
+    "v6": {
+      "original": 25,
+      "collapsed": 19,
+      "ratio": 0.76
+    }
+  },
+  "AS17858": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS9318": {
+    "v6": {
+      "original": 4,
+      "collapsed": 4,
+      "ratio": 1.0
+    }
+  },
+  "AS3786": {
+    "v6": {
+      "original": 57,
+      "collapsed": 15,
+      "ratio": 0.263158
+    }
+  },
+  "AS17421": {
+    "v6": {
+      "original": 34,
+      "collapsed": 1,
+      "ratio": 0.029412
+    }
+  },
+  "AS24158": {
+    "v6": {
+      "original": 507,
+      "collapsed": 3,
+      "ratio": 0.005917
+    }
+  },
+  "AS9674": {
+    "v6": {
+      "original": 38,
+      "collapsed": 1,
+      "ratio": 0.026316
+    }
+  },
+  "AS3462": {
+    "v6": {
+      "original": 82,
+      "collapsed": 9,
+      "ratio": 0.109756
+    }
+  },
+  "AS9416": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS38841": {
+    "v6": {
+      "original": 38,
+      "collapsed": 1,
+      "ratio": 0.026316
+    }
+  },
+  "AS131596": {
+    "v6": {
+      "original": 30,
+      "collapsed": 12,
+      "ratio": 0.4
+    }
+  },
+  "AS1221": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS4804": {
+    "v6": {
+      "original": 163,
+      "collapsed": 2,
+      "ratio": 0.01227
+    }
+  },
+  "AS7545": {
+    "v6": {
+      "original": 662,
+      "collapsed": 339,
+      "ratio": 0.512085
+    }
+  },
+  "AS4764": {
+    "v6": {
+      "original": 6,
+      "collapsed": 3,
+      "ratio": 0.5
+    }
+  },
+  "AS55836": {
+    "v6": {
+      "original": 368,
+      "collapsed": 21,
+      "ratio": 0.057065
+    }
+  },
+  "AS45609": {
+    "v6": {
+      "original": 3582,
+      "collapsed": 703,
+      "ratio": 0.196259
+    }
+  },
+  "AS38266": {
+    "v6": {
+      "original": 1363,
+      "collapsed": 332,
+      "ratio": 0.24358
+    }
+  },
+  "AS45271": {
+    "v6": {
+      "original": 1257,
+      "collapsed": 223,
+      "ratio": 0.177407
+    }
+  },
+  "AS9829": {
+    "v6": {
+      "original": 774,
+      "collapsed": 150,
+      "ratio": 0.193798
+    }
+  },
+  "AS24560": {
+    "v6": {
+      "original": 316,
+      "collapsed": 96,
+      "ratio": 0.303797
+    }
+  },
+  "AS1680": {
+    "v6": {
+      "original": 19,
+      "collapsed": 3,
+      "ratio": 0.157895
+    }
+  },
+  "AS12400": {
+    "v6": {
+      "original": 10,
+      "collapsed": 2,
+      "ratio": 0.2
+    }
+  },
+  "AS16116": {
+    "v6": {
+      "original": 64,
+      "collapsed": 21,
+      "ratio": 0.328125
+    }
+  },
+  "AS21450": {
+    "v6": {
+      "original": 7,
+      "collapsed": 5,
+      "ratio": 0.714286
+    }
+  },
+  "AS6810": {
+    "v6": {
+      "original": 18,
+      "collapsed": 5,
+      "ratio": 0.277778
+    }
+  },
+  "AS12849": {
+    "v6": {
+      "original": 2,
+      "collapsed": 1,
+      "ratio": 0.5
+    }
+  },
+  "AS39891": {
+    "v6": {
+      "original": 2120,
+      "collapsed": 33,
+      "ratio": 0.015566
+    }
+  },
+  "AS35819": {
+    "v6": {
+      "original": 379,
+      "collapsed": 17,
+      "ratio": 0.044855
+    }
+  },
+  "AS43766": {
+    "v6": {
+      "original": 758,
+      "collapsed": 78,
+      "ratio": 0.102902
+    }
+  },
+  "AS25019": {
+    "v6": {
+      "original": 523,
+      "collapsed": 83,
+      "ratio": 0.1587
+    }
+  },
+  "AS35753": {
+    "v6": {
+      "original": 77,
+      "collapsed": 1,
+      "ratio": 0.012987
+    }
+  },
+  "AS5384": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS15802": {
+    "v6": {
+      "original": 189,
+      "collapsed": 3,
+      "ratio": 0.015873
+    }
+  },
+  "AS5416": {
+    "v6": {
+      "original": 1042,
+      "collapsed": 1,
+      "ratio": 0.00096
+    }
+  },
+  "AS51375": {
+    "v6": {
+      "original": 13,
+      "collapsed": 2,
+      "ratio": 0.153846
+    }
+  },
+  "AS31452": {
+    "v6": {
+      "original": 8,
+      "collapsed": 1,
+      "ratio": 0.125
+    }
+  },
+  "AS29357": {
+    "v6": {
+      "original": 114,
+      "collapsed": 1,
+      "ratio": 0.008772
+    }
+  },
+  "AS42961": {
+    "v6": {
+      "original": 11,
+      "collapsed": 2,
+      "ratio": 0.181818
+    }
+  },
+  "AS47589": {
+    "v6": {
+      "original": 5,
+      "collapsed": 1,
+      "ratio": 0.2
+    }
+  },
+  "AS21050": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS3225": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS28885": {
+    "v6": {
+      "original": 20,
+      "collapsed": 9,
+      "ratio": 0.45
+    }
+  },
+  "AS50010": {
+    "v6": {
+      "original": 95,
+      "collapsed": 1,
+      "ratio": 0.010526
+    }
+  },
+  "AS212661": {
+    "v6": {
+      "original": 3,
+      "collapsed": 3,
+      "ratio": 1.0
+    }
+  },
+  "AS204170": {
+    "v6": {
+      "original": 8,
+      "collapsed": 7,
+      "ratio": 0.875
+    }
+  },
+  "AS42298": {
+    "v6": {
+      "original": 749,
+      "collapsed": 353,
+      "ratio": 0.471295
+    }
+  },
+  "AS211559": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS8781": {
+    "v6": {
+      "original": 11,
+      "collapsed": 2,
+      "ratio": 0.181818
+    }
+  },
+  "AS48728": {
+    "v6": {
+      "original": 31,
+      "collapsed": 1,
+      "ratio": 0.032258
+    }
+  },
+  "AS16135": {
+    "v6": {
+      "original": 103,
+      "collapsed": 25,
+      "ratio": 0.242718
+    }
+  },
+  "AS47331": {
+    "v6": {
+      "original": 1256,
+      "collapsed": 44,
+      "ratio": 0.035032
+    }
+  },
+  "AS8386": {
+    "v6": {
+      "original": 20,
+      "collapsed": 16,
+      "ratio": 0.8
+    }
+  },
+  "AS9121": {
+    "v6": {
+      "original": 130,
+      "collapsed": 7,
+      "ratio": 0.053846
+    }
+  },
+  "AS34984": {
+    "v6": {
+      "original": 339,
+      "collapsed": 100,
+      "ratio": 0.294985
+    }
+  },
+  "AS15897": {
+    "v6": {
+      "original": 66,
+      "collapsed": 1,
+      "ratio": 0.015152
+    }
+  },
+  "AS47524": {
+    "v6": {
+      "original": 181,
+      "collapsed": 67,
+      "ratio": 0.370166
+    }
+  },
+  "AS12735": {
+    "v6": {
+      "original": 417,
+      "collapsed": 35,
+      "ratio": 0.083933
+    }
+  },
+  "AS36935": {
+    "v6": {
+      "original": 3,
+      "collapsed": 1,
+      "ratio": 0.333333
+    }
+  },
+  "AS37069": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS36992": {
+    "v6": {
+      "original": 603,
+      "collapsed": 2,
+      "ratio": 0.003317
+    }
+  },
+  "AS8452": {
+    "v6": {
+      "original": 7,
+      "collapsed": 3,
+      "ratio": 0.428571
+    }
+  },
+  "AS24835": {
+    "v6": {
+      "original": 13,
+      "collapsed": 1,
+      "ratio": 0.076923
+    }
+  },
+  "AS24863": {
+    "v6": {
+      "original": 2,
+      "collapsed": 1,
+      "ratio": 0.5
+    }
+  },
+  "AS29465": {
+    "v6": {
+      "original": 41,
+      "collapsed": 1,
+      "ratio": 0.02439
+    }
+  },
+  "AS36873": {
+    "v6": {
+      "original": 7,
+      "collapsed": 6,
+      "ratio": 0.857143
+    }
+  },
+  "AS328309": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS37148": {
+    "v6": {
+      "original": 51,
+      "collapsed": 1,
+      "ratio": 0.019608
+    }
+  },
+  "AS37340": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS37061": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS327708": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS12455": {
+    "v6": {
+      "original": 4,
+      "collapsed": 1,
+      "ratio": 0.25
+    }
+  },
+  "AS33771": {
+    "v6": {
+      "original": 18,
+      "collapsed": 2,
+      "ratio": 0.111111
+    }
+  },
+  "AS36866": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS15399": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS328331": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS29975": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS36994": {
+    "v6": {
+      "original": 8,
+      "collapsed": 6,
+      "ratio": 0.75
+    }
+  },
+  "AS12091": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS37457": {
+    "v6": {
+      "original": 10,
+      "collapsed": 2,
+      "ratio": 0.2
+    }
+  },
+  "AS37168": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS5713": {
+    "v6": {
+      "original": 4,
+      "collapsed": 3,
+      "ratio": 0.75
+    }
+  },
+  "AS16637": {
+    "v6": {
+      "original": 3,
+      "collapsed": 3,
+      "ratio": 1.0
+    }
+  },
+  "AS20011": {
+    "v6": {
+      "original": 5,
+      "collapsed": 1,
+      "ratio": 0.2
+    }
+  },
+  "AS25513": {
+    "v6": {
+      "original": 10,
+      "collapsed": 10,
+      "ratio": 1.0
+    }
+  },
+  "AS31133": {
+    "v6": {
+      "original": 75,
+      "collapsed": 29,
+      "ratio": 0.386667
+    }
+  },
+  "AS25159": {
+    "v6": {
+      "original": 18,
+      "collapsed": 14,
+      "ratio": 0.777778
+    }
+  },
+  "AS31213": {
+    "v6": {
+      "original": 9,
+      "collapsed": 4,
+      "ratio": 0.444444
+    }
+  },
+  "AS12958": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS41330": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS16345": {
+    "v6": {
+      "original": 22,
+      "collapsed": 1,
+      "ratio": 0.045455
+    }
+  },
+  "AS12389": {
+    "v6": {
+      "original": 132,
+      "collapsed": 20,
+      "ratio": 0.151515
+    }
+  },
+  "AS9049": {
+    "v6": {
+      "original": 3,
+      "collapsed": 3,
+      "ratio": 1.0
+    }
+  },
+  "AS8402": {
+    "v6": {
+      "original": 4,
+      "collapsed": 1,
+      "ratio": 0.25
+    }
+  },
+  "AS35228": {
+    "v6": {
+      "original": 3,
+      "collapsed": 2,
+      "ratio": 0.666667
+    }
+  },
+  "AS12576": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS25135": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS25310": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS206067": {
+    "v6": {
+      "original": 57,
+      "collapsed": 9,
+      "ratio": 0.157895
+    }
+  },
+  "AS2856": {
+    "v6": {
+      "original": 6,
+      "collapsed": 5,
+      "ratio": 0.833333
+    }
+  },
+  "AS5607": {
+    "v6": {
+      "original": 30,
+      "collapsed": 6,
+      "ratio": 0.2
+    }
+  },
+  "AS5089": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS13285": {
+    "v6": {
+      "original": 5,
+      "collapsed": 5,
+      "ratio": 1.0
+    }
+  },
+  "AS5378": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS3215": {
+    "v6": {
+      "original": 42,
+      "collapsed": 12,
+      "ratio": 0.285714
+    }
+  },
+  "AS5410": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS49902": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS51207": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS12322": {
+    "v6": {
+      "original": 13,
+      "collapsed": 1,
+      "ratio": 0.076923
+    }
+  },
+  "AS15557": {
+    "v6": {
+      "original": 12,
+      "collapsed": 9,
+      "ratio": 0.75
+    }
+  },
+  "AS12479": {
+    "v6": {
+      "original": 1438,
+      "collapsed": 4,
+      "ratio": 0.002782
+    }
+  },
+  "AS15704": {
+    "v6": {
+      "original": 56,
+      "collapsed": 10,
+      "ratio": 0.178571
+    }
+  },
+  "AS3352": {
+    "v6": {
+      "original": 15,
+      "collapsed": 3,
+      "ratio": 0.2
+    }
+  },
+  "AS6739": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS12430": {
+    "v6": {
+      "original": 3,
+      "collapsed": 2,
+      "ratio": 0.666667
+    }
+  },
+  "AS57269": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS30722": {
+    "v6": {
+      "original": 3,
+      "collapsed": 3,
+      "ratio": 1.0
+    }
+  },
+  "AS16232": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS24608": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS29447": {
+    "v6": {
+      "original": 13,
+      "collapsed": 2,
+      "ratio": 0.153846
+    }
+  },
+  "AS3269": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS1267": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS12874": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS1136": {
+    "v6": {
+      "original": 17,
+      "collapsed": 14,
+      "ratio": 0.823529
+    }
+  },
+  "AS13127": {
+    "v6": {
+      "original": 9,
+      "collapsed": 7,
+      "ratio": 0.777778
+    }
+  },
+  "AS33915": {
+    "v6": {
+      "original": 29,
+      "collapsed": 23,
+      "ratio": 0.793103
+    }
+  },
+  "AS50266": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS6805": {
+    "v6": {
+      "original": 11,
+      "collapsed": 2,
+      "ratio": 0.181818
+    }
+  },
+  "AS3320": {
+    "v6": {
+      "original": 82,
+      "collapsed": 41,
+      "ratio": 0.5
+    }
+  },
+  "AS3209": {
+    "v6": {
+      "original": 19,
+      "collapsed": 14,
+      "ratio": 0.736842
+    }
+  },
+  "AS8881": {
+    "v6": {
+      "original": 105,
+      "collapsed": 18,
+      "ratio": 0.171429
+    }
+  },
+  "AS5617": {
+    "v6": {
+      "original": 4,
+      "collapsed": 2,
+      "ratio": 0.5
+    }
+  },
+  "AS201019": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS12912": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS8374": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS39603": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS29314": {
+    "v6": {
+      "original": 12,
+      "collapsed": 1,
+      "ratio": 0.083333
+    }
+  },
+  "AS28403": {
+    "v6": {
+      "original": 350,
+      "collapsed": 144,
+      "ratio": 0.411429
+    }
+  },
+  "AS28469": {
+    "v6": {
+      "original": 30,
+      "collapsed": 13,
+      "ratio": 0.433333
+    }
+  },
+  "AS7438": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS265540": {
+    "v6": {
+      "original": 8,
+      "collapsed": 6,
+      "ratio": 0.75
+    }
+  },
+  "AS8151": {
+    "v6": {
+      "original": 456,
+      "collapsed": 160,
+      "ratio": 0.350877
+    }
+  },
+  "AS28548": {
+    "v6": {
+      "original": 180,
+      "collapsed": 3,
+      "ratio": 0.016667
+    }
+  },
+  "AS17072": {
+    "v6": {
+      "original": 1399,
+      "collapsed": 699,
+      "ratio": 0.499643
+    }
+  },
+  "AS13999": {
+    "v6": {
+      "original": 509,
+      "collapsed": 248,
+      "ratio": 0.48723
+    }
+  },
+  "AS26599": {
+    "v6": {
+      "original": 252,
+      "collapsed": 28,
+      "ratio": 0.111111
+    }
+  },
+  "AS27699": {
+    "v6": {
+      "original": 20,
+      "collapsed": 8,
+      "ratio": 0.4
+    }
+  },
+  "AS28573": {
+    "v6": {
+      "original": 1577,
+      "collapsed": 131,
+      "ratio": 0.083069
+    }
+  },
+  "AS26615": {
+    "v6": {
+      "original": 348,
+      "collapsed": 3,
+      "ratio": 0.008621
+    }
+  },
+  "AS4230": {
+    "v6": {
+      "original": 6,
+      "collapsed": 6,
+      "ratio": 1.0
+    }
+  },
+  "AS18881": {
+    "v6": {
+      "original": 73,
+      "collapsed": 31,
+      "ratio": 0.424658
+    }
+  },
+  "AS7738": {
+    "v6": {
+      "original": 2,
+      "collapsed": 2,
+      "ratio": 1.0
+    }
+  },
+  "AS8167": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS19037": {
+    "v6": {
+      "original": 706,
+      "collapsed": 277,
+      "ratio": 0.392351
+    }
+  },
+  "AS7303": {
+    "v6": {
+      "original": 98,
+      "collapsed": 3,
+      "ratio": 0.030612
+    }
+  },
+  "AS22927": {
+    "v6": {
+      "original": 19,
+      "collapsed": 9,
+      "ratio": 0.473684
+    }
+  },
+  "AS11664": {
+    "v6": {
+      "original": 1110,
+      "collapsed": 4,
+      "ratio": 0.003604
+    }
+  },
+  "AS10834": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS12252": {
+    "v6": {
+      "original": 819,
+      "collapsed": 2,
+      "ratio": 0.002442
+    }
+  },
+  "AS6147": {
+    "v6": {
+      "original": 206,
+      "collapsed": 1,
+      "ratio": 0.004854
+    }
+  },
+  "AS21575": {
+    "v6": {
+      "original": 4,
+      "collapsed": 3,
+      "ratio": 0.75
+    }
+  },
+  "AS262210": {
+    "v6": {
+      "original": 4,
+      "collapsed": 2,
+      "ratio": 0.5
+    }
+  },
+  "AS265691": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS10620": {
+    "v6": {
+      "original": 151,
+      "collapsed": 64,
+      "ratio": 0.423841
+    }
+  },
+  "AS3816": {
+    "v6": {
+      "original": 13,
+      "collapsed": 11,
+      "ratio": 0.846154
+    }
+  },
+  "AS27831": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS14080": {
+    "v6": {
+      "original": 175,
+      "collapsed": 50,
+      "ratio": 0.285714
+    }
+  },
+  "AS13489": {
+    "v6": {
+      "original": 47,
+      "collapsed": 43,
+      "ratio": 0.914894
+    }
+  },
+  "AS19429": {
+    "v6": {
+      "original": 103,
+      "collapsed": 63,
+      "ratio": 0.61165
+    }
+  },
+  "AS27651": {
+    "v6": {
+      "original": 360,
+      "collapsed": 68,
+      "ratio": 0.188889
+    }
+  },
+  "AS27680": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS52341": {
+    "v6": {
+      "original": 5,
+      "collapsed": 1,
+      "ratio": 0.2
+    }
+  },
+  "AS27995": {
+    "v6": {
+      "original": 6,
+      "collapsed": 4,
+      "ratio": 0.666667
+    }
+  },
+  "AS7418": {
+    "v6": {
+      "original": 0,
+      "collapsed": 0,
+      "ratio": null
+    }
+  },
+  "AS22047": {
+    "v6": {
+      "original": 1,
+      "collapsed": 1,
+      "ratio": 1.0
+    }
+  },
+  "AS27901": {
+    "v6": {
+      "original": 22,
+      "collapsed": 20,
+      "ratio": 0.909091
+    }
+  },
+  "AS6535": {
+    "v6": {
+      "original": 5,
+      "collapsed": 3,
+      "ratio": 0.6
+    }
+  }
+}
